@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 112" role="img" aria-label="CreditChain logo">
+  <g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="56" cy="56" r="42" />
+  </g>
+  <text
+    x="56"
+    y="56"
+    dy="0.35em"
+    text-anchor="middle"
+    fill="currentColor"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="52"
+    font-weight="700"
+  >
+    C
+  </text>
+  <text
+    x="116"
+    y="56"
+    dy="0.35em"
+    fill="currentColor"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="56"
+    font-weight="700"
+    letter-spacing="0.4"
+  >
+    CreditChain
+  </text>
+</svg>

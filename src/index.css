@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #f5f7fb;
+  --bg-elevated: #eef3ff;
+  --panel: rgba(255, 255, 255, 0.92);
+  --panel-strong: rgba(8, 20, 36, 0.96);
+  --text-primary: #0f1729;
+  --text-secondary: #25324a;
+  --text-muted: #56637d;
+  --text-dim: #7583a1;
+  --accent: #2041ff;
+  --accent-secondary: #36c2ff;
+  --accent-gold: #f1c232;
+  --line: rgba(32, 65, 255, 0.12);
+  --shadow: 0 30px 70px rgba(14, 24, 47, 0.12);
+  --font-display: 'Syne', 'Avenir Next', sans-serif;
+  --font-body: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at top, rgba(214, 230, 255, 0.9), #f5f7fb 42%),
+    linear-gradient(180deg, #f7f9fd, #eef3ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: transparent;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  font-weight: 500;
+  text-decoration: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin-top: 0;
+}
+
+::selection {
+  color: #ffffff;
+  background: rgba(32, 65, 255, 0.85);
+}
